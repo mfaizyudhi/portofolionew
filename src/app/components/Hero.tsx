@@ -69,7 +69,7 @@ export function Hero() {
                 />
               </button>
             <a
-              href="LINK_GOOGLE_DRIVE_CV_KAMU"
+              href="https://drive.google.com/file/d/1al3DgJPOogFvS0xZd996Dy1p5lZkiThF/view?usp=sharingAMU"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-white/12 text-[#F8FAFC] text-sm font-medium hover:border-white/24 hover:bg-white/5 transition-all duration-200"
@@ -82,9 +82,9 @@ export function Hero() {
             {/* Stats */}
             <div className="flex gap-8 pt-4 border-t border-white/8">
               {[
-                { value: "15+", label: "Projects Built" },
-                { value: "3+", label: "Years Learning" },
-                { value: "100%", label: "Commitment" },
+                { value: "15+", label: "Project" },
+                { value: "3+", label: "Tahun Belajar" },
+                { value: "100%", label: "Komitmen" },
               ].map((stat) => (
                 <div key={stat.label}>
                   <div
