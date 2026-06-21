@@ -1,10 +1,10 @@
 import { Mail, Linkedin, Github, Instagram } from "lucide-react";
 
 const SOCIALS = [
-  { href: "mailto:alex.dev@email.com", Icon: Mail, label: "Email" },
-  { href: "https://linkedin.com", Icon: Linkedin, label: "LinkedIn" },
-  { href: "https://github.com", Icon: Github, label: "GitHub" },
-  { href: "https://instagram.com", Icon: Instagram, label: "Instagram" },
+  { href: "mfaiz091004.dev@email.com", Icon: Mail, label: "Email" },
+  { href: "https://www.linkedin.com/in/m-faiz-yudhi-firmansyah-1a7179338", Icon: Linkedin, label: "LinkedIn" },
+  { href: "https://github.com/mfaizyudhi", Icon: Github, label: "GitHub" },
+  { href: "https://www.instagram.com/faiz.yf?igsh=Y3FtcGRiZXMxY2F6", Icon: Instagram, label: "Instagram" },
 ];
 
 export function Footer() {
@@ -15,7 +15,7 @@ export function Footer() {
           className="text-[#94A3B8] text-sm"
           style={{ fontFamily: "'Inter', sans-serif" }}
         >
-          © {new Date().getFullYear()} Alex. Built with React & Tailwind CSS.
+          © {new Date().getFullYear()} M Faiz Yudhi Firmansyah. 
         </p>
         <div className="flex items-center gap-4">
           {SOCIALS.map(({ href, Icon, label }) => (

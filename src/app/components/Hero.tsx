@@ -82,7 +82,7 @@ export function Hero() {
             {/* Stats */}
             <div className="flex gap-8 pt-4 border-t border-white/8">
               {[
-                { value: "5+", label: "Projects Built" },
+                { value: "15+", label: "Projects Built" },
                 { value: "3+", label: "Years Learning" },
                 { value: "100%", label: "Commitment" },
               ].map((stat) => (
